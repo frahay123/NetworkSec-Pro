@@ -112,7 +112,7 @@ def log_prediction(prediction_data: dict, features: List[float]):
             }
         
         is_attack = 1 if prediction_data['prediction'] == 'DDoS Attack' else 0
-        
+        print(prediction_data['prediction'])
         cursor.execute("""
             INSERT INTO predictions (
                 timestamp, prediction, confidence, probabilities, model_used,
