@@ -1,0 +1,84 @@
+{
+  "test_results": {
+    "Random Forest": {
+      "accuracy": 0.9998449371995658,
+      "f1_weighted": 0.9998449376696144,
+      "f1_macro": 0.9998420858863633,
+      "confidence_mean": 0.9996293747959624,
+      "confidence_std": 0.008302562397886128,
+      "confidence_min": 0.51248184181489,
+      "confidence_max": 1.0,
+      "high_confidence_percent": 99.52816605010743
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.9998449371995658,
+      "f1_weighted": 0.9998449357884567,
+      "f1_macro": 0.9998420820554745,
+      "confidence_mean": 0.9999386644826623,
+      "confidence_std": 0.003956576051935649,
+      "confidence_min": 0.516407254432618,
+      "confidence_max": 0.9999806318677226,
+      "high_confidence_percent": 99.98670890281993
+    },
+    "Neural Network": {
+      "accuracy": 0.9996455707418648,
+      "f1_weighted": 0.9996455621334726,
+      "f1_macro": 0.9996390337441159,
+      "confidence_mean": 0.9991782208112288,
+      "confidence_std": 0.012930243637511317,
+      "confidence_min": 0.5201208446876016,
+      "confidence_max": 1.0,
+      "high_confidence_percent": 99.48607757570387
+    },
+    "Ensemble": {
+      "accuracy": 0.9999113926854661,
+      "f1_weighted": 0.9999113932225725,
+      "f1_macro": 0.9999097639106638,
+      "confidence_mean": 0.9995136090618677,
+      "confidence_std": 0.008362078720036154,
+      "confidence_min": 0.5013873575467779,
+      "confidence_max": 0.9999935439559074,
+      "high_confidence_percent": 99.53259641583413
+    }
+  },
+  "cv_scores": {
+    "Random Forest": {
+      "accuracy_mean": 0.99986708678931,
+      "accuracy_std": 6.410647026881345e-05,
+      "f1_mean": 0.9998670890534015,
+      "f1_std": 6.410446448394697e-05,
+      "training_time": 50.70343279838562
+    },
+    "Gradient Boosting": {
+      "accuracy_mean": 0.999878162519599,
+      "accuracy_std": 4.827916765808375e-05,
+      "f1_mean": 0.9998781620155295,
+      "f1_std": 4.8279581918243176e-05,
+      "training_time": 3206.05064702034
+    },
+    "Neural Network": {
+      "accuracy_mean": 0.9996234116751553,
+      "accuracy_std": 0.00011158645864395959,
+      "f1_mean": 0.9996234178755833,
+      "f1_std": 0.00011158416143900532,
+      "training_time": 195.25637292861938
+    },
+    "Ensemble": {
+      "accuracy_mean": 0.9999058530721413,
+      "accuracy_std": 4.499073518771739e-05,
+      "f1_mean": 0.9999058544351472,
+      "f1_std": 4.4989496631188463e-05,
+      "training_time": 0
+    }
+  },
+  "timestamp": "2025-09-16T23:58:45.661914",
+  "dataset_info": {
+    "total_features": 78,
+    "model_types": [
+      "Random Forest",
+      "Gradient Boosting",
+      "Neural Network",
+      "Ensemble"
+    ]
+  }
+}
